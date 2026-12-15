@@ -1,0 +1,4 @@
+# 独立暖暖挂件：使用自己的插件行 id，与 dsh-whale-widget-plus / dsh-whale-widget 互不冲突
+- insert:
+    - id: dsh-nikki-widget
+      name: dsh-nikki-widget

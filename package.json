@@ -1,0 +1,52 @@
+{
+  "name": "dsh-nikki-widget",
+  "version": "0.1.0",
+  "description": "参考 dsh-whale-widget-plus（作者：aploses）开发的美化挂件：为 DSH 界面带来苏暖暖的四态角色立绘、暖暖主题气泡与玫瑰配色、原创暖心台词和提示音，并保留余额、用量与每轮消耗显示。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "widget",
+    "nikki",
+    "infinity-nikki",
+    "苏暖暖",
+    "暖暖挂件"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "icon": "./icon.png",
+  "exports": {
+    ".": "./lib/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.png"
+  },
+  "files": [
+    "lib",
+    "assets",
+    "icon.png",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "LICENSE",
+    "PROVENANCE.md",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "license": "MIT",
+  "author": "NikkiWidget",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hprike1993-star/dsh-nikki-widget.git"
+  },
+  "homepage": "https://github.com/hprike1993-star/dsh-nikki-widget#readme",
+  "bugs": {
+    "url": "https://github.com/hprike1993-star/dsh-nikki-widget/issues"
+  }
+}
