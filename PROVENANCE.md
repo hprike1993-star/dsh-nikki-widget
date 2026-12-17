@@ -13,11 +13,11 @@
 | 名称 | 文件 | 说明 |
 |---|---|---|
 | 闲坐暖暖 | `assets/roles/idle.png` | 闲置立绘，240×240 透明背景 PNG |
-| 灵感暖暖 | `assets/roles/running.png` | 任务运行中立绘，240×240 透明背景 PNG |
-| 元气暖暖 | `assets/roles/done.png` | 任务完成立绘，240×240 透明背景 PNG |
+| 思考暖暖 | `assets/roles/running.png` | 任务运行中立绘，240×240 透明背景 PNG |
+| 灵感暖暖 | `assets/roles/done.png` | 任务完成立绘，240×240 透明背景 PNG |
 | 举牌暖暖 | `assets/roles/approval.png` | 等待授权立绘，240×240 透明背景 PNG |
 
-`icon.png`（256×256 PNG）由「元气暖暖」缩放生成，仅作插件图标标识。
+`icon.png`（256×256 PNG）由「灵感暖暖」缩放生成，仅作插件图标标识。
 
 ## 提示音
 
